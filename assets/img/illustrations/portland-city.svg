@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <title>Illustration of the Portland skyline and a river bridge</title>
+  <defs>
+    <linearGradient id="csky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3E6CC"/>
+      <stop offset="1" stop-color="#F7F3EA"/>
+    </linearGradient>
+    <linearGradient id="cwater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A5A78"/>
+      <stop offset="1" stop-color="#17324D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#csky)"/>
+  <path d="M760 430 L900 250 Q910 240 920 250 L1080 430 Z" fill="#C9D1D6"/>
+  <path d="M858 304 L900 250 Q910 240 920 250 L964 304 L946 314 L930 300 L912 318 L896 302 L876 316 Z" fill="#FFFFFF"/>
+  <!-- skyline back -->
+  <g fill="#7D93A6">
+    <rect x="120" y="330" width="70" height="200"/><rect x="200" y="290" width="54" height="240"/>
+    <rect x="262" y="350" width="80" height="180"/><rect x="520" y="300" width="60" height="230"/>
+    <rect x="590" y="360" width="90" height="170"/><rect x="700" y="340" width="56" height="190"/>
+  </g>
+  <!-- skyline front -->
+  <g fill="#3A5A78">
+    <rect x="160" y="380" width="64" height="150"/><path d="M300 520 V250 l40 -40 40 40 V520 Z"/>
+    <rect x="392" y="320" width="74" height="210"/><rect x="474" y="270" width="52" height="260"/>
+    <rect x="536" y="390" width="70" height="140"/><rect x="620" y="300" width="48" height="230"/>
+    <rect x="676" y="410" width="80" height="120"/>
+  </g>
+  <g fill="#F7F3EA" opacity=".55">
+    <rect x="404" y="340" width="8" height="8"/><rect x="420" y="340" width="8" height="8"/><rect x="436" y="340" width="8" height="8"/>
+    <rect x="404" y="364" width="8" height="8"/><rect x="436" y="364" width="8" height="8"/>
+    <rect x="484" y="300" width="8" height="8"/><rect x="500" y="300" width="8" height="8"/><rect x="484" y="324" width="8" height="8"/>
+    <rect x="316" y="290" width="8" height="8"/><rect x="332" y="290" width="8" height="8"/><rect x="348" y="314" width="8" height="8"/>
+  </g>
+  <rect x="0" y="520" width="1200" height="12" fill="#8FA58B"/>
+  <!-- river -->
+  <rect x="0" y="532" width="1200" height="268" fill="url(#cwater)"/>
+  <!-- arch bridge -->
+  <path d="M0 560 H1200" stroke="#C5A46D" stroke-width="10"/>
+  <path d="M260 560 Q600 330 940 560" fill="none" stroke="#C5A46D" stroke-width="10"/>
+  <g stroke="#C5A46D" stroke-width="3" opacity=".9">
+    <path d="M340 505 V560"/><path d="M420 462 V560"/><path d="M500 436 V560"/><path d="M600 425 V560"/>
+    <path d="M700 436 V560"/><path d="M780 462 V560"/><path d="M860 505 V560"/>
+  </g>
+  <g fill="#2A4A66"><rect x="250" y="560" width="20" height="240"/><rect x="930" y="560" width="20" height="240"/></g>
+  <g stroke="#F7F3EA" stroke-linecap="round" opacity=".4" stroke-width="3">
+    <path d="M90 640 h120"/><path d="M420 690 h160"/><path d="M760 650 h100"/><path d="M1000 720 h140"/>
+  </g>
+</svg>

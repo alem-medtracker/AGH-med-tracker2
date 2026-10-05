@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alem-medtracker.github.io/AGH-med-tracker2/sitemap.xml

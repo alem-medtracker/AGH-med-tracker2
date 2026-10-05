@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case Manager Information Sheet | Glory Group Home Inc. | Portland, Oregon</title>
+  <meta name="description" content="One-page information sheet for case managers: Glory Group Home Inc., Adult 24-Hour Residential Services in Northeast Portland, Oregon. Availability, home details, and contact information.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-serif-display-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/sheet.css">
+</head>
+<body>
+  <div class="toolbar" role="region" aria-label="Sheet actions">
+    <a class="toolbar__back" href="index.html#case-managers">← Back to website</a>
+    <div class="toolbar__actions">
+      <a class="toolbar__btn toolbar__btn--ghost" href="downloads/glory-group-home-case-manager-sheet.pdf" download>Download PDF</a>
+      <button class="toolbar__btn" type="button" id="print-btn">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet" id="main">
+    <header class="sheet__header">
+      <div class="sheet__brand">
+        <svg class="sheet__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5 4 18v17h11v-10h10v10h11V18Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 13.5a3.2 3.2 0 0 1 4.8 4.2L20 22.4l-4.8-4.7a3.2 3.2 0 0 1 4.8-4.2Z" fill="#C5A46D"/></svg>
+        <div>
+          <p class="sheet__doc">Case Manager Information Sheet</p>
+          <h1 class="sheet__name" data-bind="business">Glory Group Home Inc.</h1>
+          <p class="sheet__service" data-bind="service">Adult <span class="nowrap">24-Hour</span> Residential Services</p>
+        </div>
+      </div>
+      <div class="sheet__vacancy">
+        <p class="sheet__vacancy-count"><span data-vacancy="number"></span> <span data-vacancy="unit">Openings</span></p>
+        <p class="sheet__vacancy-status" data-referral="status">Accepting Referrals</p>
+      </div>
+    </header>
+
+    <section class="sheet__intro">
+      <div class="sheet__photo" data-photo>
+        <img src="assets/img/home/exterior-1024.jpg" width="1024" height="683" alt="The Glory Group Home Inc. house in Northeast Portland" onerror="this.closest('[data-photo]').classList.add('is-missing')">
+      </div>
+      <div>
+        <p class="sheet__lead">A welcoming Adult <span class="nowrap">24-Hour</span> Residential home in Northeast Portland, led by an owner with <strong>more than 10 years of experience supporting individuals with disabilities</strong> and a strong educational background.</p>
+        <p data-vacancy="cm-sentence">Glory Group Home Inc. currently has residential openings in our Northeast Portland Adult <span class="nowrap">24-Hour</span> Residential home.</p>
+        <p>We welcome conversations with case managers and support teams to determine whether our home may be an appropriate match for an individual's needs, preferences, and goals.</p>
+      </div>
+    </section>
+
+    <section class="sheet__facts" aria-label="Quick facts">
+      <dl>
+        <div><dt>Availability</dt><dd data-vacancy="label">Openings Available</dd></div>
+        <div><dt>Referral Status</dt><dd data-referral="status">Accepting Referrals</dd></div>
+        <div><dt>Service</dt><dd>Adult <span class="nowrap">24-Hour</span> Residential</dd></div>
+        <div><dt>Population</dt><dd>Adults 18+</dd></div>
+        <div><dt>Gender</dt><dd>No Gender Preference</dd></div>
+        <div><dt>Home Size</dt><dd>Small <span data-bind="capacity">3</span>-Resident Setting</dd></div>
+        <div><dt>Transportation</dt><dd>Available</dd></div>
+        <div><dt>Location</dt><dd>NE Portland, OR <span data-bind="zip">97211</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="sheet__cols">
+      <div>
+        <h2 class="sheet__h2">The Home</h2>
+        <ul class="sheet__list">
+          <li>Small three-resident residential setting</li>
+          <li>Comfortable, clean, well-maintained home</li>
+          <li>Shared living spaces and personal space</li>
+          <li>Person-centered support built around each individual's plan</li>
+          <li>Collaboration with case managers, families, guardians &amp; support teams</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="sheet__h2">Community Access</h2>
+        <ul class="sheet__list">
+          <li>Transportation support available</li>
+          <li>Nearby public transportation options</li>
+          <li>Recreation &amp; outdoor opportunities, including Columbia River-area recreation</li>
+          <li>Parks, walking, shopping, dining &amp; community events</li>
+          <li>Access to Downtown Portland &amp; Portland-area destinations</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sheet__leadership">
+      <p class="sheet__ten" aria-hidden="true">10+</p>
+      <div>
+        <h2 class="sheet__h2 sheet__h2--light">Experienced Leadership</h2>
+        <p>Led by an owner with 10+ years of experience supporting individuals with disabilities and a strong educational background. Owner-led, directly involved, and committed to dignity, choice, independence, health and safety, and community participation.</p>
+      </div>
+    </section>
+
+    <footer class="sheet__footer">
+      <div class="sheet__contact">
+        <h2 class="sheet__h2">Contact About a Referral</h2>
+        <ul>
+          <li><span class="sheet__label">Phone</span> <a href="tel:5035727272" data-href="tel"><strong data-bind="phone">503-572-7272</strong></a></li>
+          <li><span class="sheet__label">Email</span> <a href="mailto:glorygh2023@gmail.com" data-href="mailto"><strong data-bind="email">glorygh2023@gmail.com</strong></a></li>
+          <li><span class="sheet__label">Address</span> <span data-bind="address">9437 NE Blue Heron Ct, Portland, OR 97211</span></li>
+        </ul>
+        <p class="sheet__note">Please do not send confidential records by regular email. We will coordinate an appropriate secure method for exchanging referral documentation.</p>
+      </div>
+      <div class="sheet__qr">
+        <div id="qr" class="sheet__qr-code" role="img" aria-label="QR code linking to the Glory Group Home Inc. website"></div>
+        <p>Scan to visit our website<br><span class="sheet__url" id="site-url"></span></p>
+      </div>
+    </footer>
+    <p class="sheet__licensed">Licensed Adult <span class="nowrap">24-Hour</span> Residential Provider · Each placement is considered individually; an inquiry does not guarantee placement.</p>
+  </main>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/vendor/qrcode.js"></script>
+  <script>
+    (function () {
+      var url = window.GLORY_SITE.websiteUrl;
+      var qr = qrcode(0, "M");
+      qr.addData(url);
+      qr.make();
+      document.getElementById("qr").innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+      document.getElementById("site-url").textContent = url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+      document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <title>Illustration of a tree-lined walking trail in a park</title>
+  <defs>
+    <linearGradient id="psky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4EBE2"/>
+      <stop offset="1" stop-color="#F7F3EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#psky)"/>
+  <path d="M0 420 C240 360 480 400 720 380 S1080 350 1200 370 V800 H0 Z" fill="#B6C4B2"/>
+  <path d="M0 500 C260 460 520 500 800 480 S1100 460 1200 470 V800 H0 Z" fill="#8FA58B"/>
+  <!-- path -->
+  <path d="M560 470 C600 520 520 580 470 640 C420 700 380 750 360 800 H760 C730 740 690 690 690 630 C690 570 630 520 600 470 Z" fill="#E9DCC0"/>
+  <path d="M0 620 C200 600 420 640 470 640 L360 800 H0 Z" fill="#6F8A6C" opacity=".6"/>
+  <path d="M690 630 C800 610 1000 600 1200 620 V800 H760 Z" fill="#6F8A6C" opacity=".6"/>
+  <!-- trees -->
+  <g>
+    <rect x="166" y="420" width="14" height="140" fill="#5A4B3A"/><circle cx="173" cy="390" r="82" fill="#4E6A56"/><circle cx="120" cy="430" r="52" fill="#5F7D63"/>
+    <rect x="330" y="440" width="10" height="90" fill="#5A4B3A"/><circle cx="335" cy="420" r="52" fill="#6F8A6C"/>
+    <rect x="900" y="410" width="14" height="150" fill="#5A4B3A"/><circle cx="907" cy="380" r="90" fill="#3D5B49"/><circle cx="980" cy="430" r="56" fill="#4E6A56"/>
+    <rect x="1080" y="450" width="10" height="90" fill="#5A4B3A"/><circle cx="1085" cy="428" r="50" fill="#5F7D63"/>
+    <path d="M760 470 l26-96 26 96z" fill="#2E4A3C"/><path d="M800 476 l20-74 20 74z" fill="#3D5B49"/>
+    <path d="M420 470 l22-80 22 80z" fill="#2E4A3C"/>
+  </g>
+  <!-- bench -->
+  <g fill="#17324D">
+    <rect x="820" y="640" width="120" height="10" rx="3"/><rect x="820" y="618" width="120" height="8" rx="3"/>
+    <rect x="830" y="650" width="8" height="30"/><rect x="922" y="650" width="8" height="30"/>
+  </g>
+  <circle cx="1010" cy="170" r="54" fill="#E6CF9F" opacity=".7"/>
+</svg>
