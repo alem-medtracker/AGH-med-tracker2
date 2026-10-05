@@ -46,7 +46,7 @@ The site is built to use the **actual photograph of the house** in the hero, Our
    ./scripts/optimize-home-photo.sh ~/Desktop/glory-home.jpg
    ```
 
-   This uses ImageMagick to create compressed, responsive versions (`assets/img/home/exterior-640/1024/1600/2400.jpg` and `.webp`). It also removes location metadata from the files.
+   This uses ImageMagick to create compressed, responsive versions (`assets/img/home/exterior-640/1024/1600.jpg` and `.webp`). It also removes location metadata from the files.
 3. Commit and publish. No other edits are needed.
 
 **More room photos:** put them in `assets/img/gallery/`, for example `living-room.jpg`. Then set the matching `src` in the `gallery` list in `site-config.js`. Rooms without a photo show a tidy "Photo coming soon" tile. To hide those tiles, set `showEmptyGallerySlots: false`.
