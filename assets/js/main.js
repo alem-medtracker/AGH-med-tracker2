@@ -141,6 +141,22 @@
     lightbox.addEventListener("click", function (e) { if (e.target === lightbox) lightbox.close(); });
   }
 
+  /* ---------------- Section photo placeholders ---------------- */
+  each("[data-photo-slot]", function (fig) {
+    var cfg = (C.sectionPhotos || {})[fig.getAttribute("data-photo-slot")];
+    if (!cfg || !cfg.src) return;
+    var img = new Image();
+    img.src = cfg.src;
+    img.alt = cfg.alt || "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.className = "photo-slot__img";
+    img.addEventListener("load", function () {
+      var frame = fig.querySelector(".photo-slot__frame");
+      if (frame) frame.replaceWith(img);
+    });
+  });
+
   /* ---------------- Navigation ---------------- */
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav__toggle");

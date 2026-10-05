@@ -49,6 +49,8 @@ The site is built to use the **actual photograph of the house** in the hero, Our
    This uses ImageMagick to create compressed, responsive versions (`assets/img/home/exterior-640/1024/1600.jpg` and `.webp`). It also removes location metadata from the files.
 3. Commit and publish. No other edits are needed.
 
+**Section photos:** the Support, Transportation, Neighborhood and Activities sections each have a "Photo coming soon" placeholder. Put a photo in `assets/img/gallery/` and set its `src` (and a short `alt` description) under `sectionPhotos` in `site-config.js`; the placeholder is replaced automatically.
+
 **More room photos:** put them in `assets/img/gallery/`, for example `living-room.jpg`. Then set the matching `src` in the `gallery` list in `site-config.js`. Rooms without a photo show a tidy "Photo coming soon" tile. To hide those tiles, set `showEmptyGallerySlots: false`.
 
 ## 3. Referral inquiry form
@@ -75,7 +77,7 @@ They are currently set to `https://alem-medtracker.github.io/AGH-med-tracker2/`,
 - Leadership is described only as "an owner with more than 10 years of experience supporting individuals with disabilities and a strong educational background." The site names no degrees, schools, certifications or licenses beyond "Licensed Adult 24-Hour Residential Provider."
 - It has no testimonials, resident names or stories, staffing ratios, awards, partnerships, government logos or endorsements, crime or safety statistics, or travel times.
 - It claims no nursing, medical or clinical services.
-- Supporting visuals are original illustrations of the Portland area and are labeled as illustrations. The site has no stock people who could be mistaken for residents or staff.
+- Supporting visuals are original illustrations of Oregon community life (including adults with and without disabilities enjoying the outdoors together) and are labeled as illustrations, not photos of residents or staff.
 - Every inquiry is described as considered individually. Placement is never implied to be automatic.
 
 ## 6. Regenerating the social image and the sheet PDF (optional)

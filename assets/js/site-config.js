@@ -21,7 +21,7 @@ window.GLORY_SITE = {
   /* ---------- Business & contact ---------- */
   businessName: "Glory Group Home Inc.",
   service: "Adult 24-Hour Residential Services",
-  phone: "503-572-7272",
+  phone: "503-573-7272",
   email: "glorygh2023@gmail.com",
   address: {
     street: "9437 NE Blue Heron Ct",
@@ -43,6 +43,18 @@ window.GLORY_SITE = {
      address above. To receive submissions directly, paste the endpoint
      from a form service (for example a Formspree form URL) here.       */
   formEndpoint: "",
+
+  /* ---------- Section photos ----------
+     Placeholder spaces in the Support, Transportation, Neighborhood and
+     Activities sections. Add a photo to assets/img/gallery/ and set its
+     "src" (and a short description in "alt") to show it. Leave "src"
+     empty to keep the "Photo coming soon" placeholder.                  */
+  sectionPhotos: {
+    support: { src: "", alt: "" },
+    transportation: { src: "", alt: "" },
+    neighborhood: { src: "", alt: "" },
+    activities: { src: "", alt: "" },
+  },
 
   /* ---------- Photo gallery ----------
      Add real photos of the home to assets/img/gallery/ and set "src"
