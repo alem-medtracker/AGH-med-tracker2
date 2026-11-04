@@ -44,16 +44,33 @@ window.GLORY_SITE = {
      from a form service (for example a Formspree form URL) here.       */
   formEndpoint: "",
 
-  /* ---------- Section photos ----------
-     Placeholder spaces in the Support, Transportation, Neighborhood and
-     Activities sections. Add a photo to assets/img/gallery/ and set its
-     "src" (and a short description in "alt") to show it. Leave "src"
-     empty to keep the "Photo coming soon" placeholder.                  */
+  /* ---------- Section pictures ----------
+     Pictures in the Support, Transportation, Neighborhood and Activities
+     sections. They currently show illustrations. To use a real photo,
+     put it in assets/img/gallery/, then change "src" to its file name,
+     update "alt" to describe it, and set "caption" to "" (or your own
+     caption). Set "src" to "" to show a "Photo coming soon" space.      */
   sectionPhotos: {
-    support: { src: "", alt: "" },
-    transportation: { src: "", alt: "" },
-    neighborhood: { src: "", alt: "" },
-    activities: { src: "", alt: "" },
+    support: {
+      src: "assets/img/illustrations/cooking-together.svg",
+      alt: "Illustration of adults cooking a meal together in a home kitchen",
+      caption: "Illustration",
+    },
+    transportation: {
+      src: "assets/img/illustrations/heading-out.svg",
+      alt: "Illustration of adults heading out together in a van for a community outing",
+      caption: "Illustration",
+    },
+    neighborhood: {
+      src: "assets/img/illustrations/neighborhood-walk.svg",
+      alt: "Illustration of neighbors walking together on a tree-lined residential street",
+      caption: "Illustration",
+    },
+    activities: {
+      src: "assets/img/illustrations/art-and-games.svg",
+      alt: "Illustration of adults enjoying an afternoon of art and board games together",
+      caption: "Illustration",
+    },
   },
 
   /* ---------- Photo gallery ----------

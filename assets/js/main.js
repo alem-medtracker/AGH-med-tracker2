@@ -144,17 +144,29 @@
   /* ---------------- Section photo placeholders ---------------- */
   each("[data-photo-slot]", function (fig) {
     var cfg = (C.sectionPhotos || {})[fig.getAttribute("data-photo-slot")];
-    if (!cfg || !cfg.src) return;
-    var img = new Image();
-    img.src = cfg.src;
+    var frame = fig.querySelector(".photo-slot__frame");
+    if (!cfg || !cfg.src || !frame) return;
+    var img = document.createElement("img");
+    img.className = "photo-slot__img";
     img.alt = cfg.alt || "";
     img.loading = "lazy";
     img.decoding = "async";
-    img.className = "photo-slot__img";
-    img.addEventListener("load", function () {
-      var frame = fig.querySelector(".photo-slot__frame");
-      if (frame) frame.replaceWith(img);
+    img.width = 1600;
+    img.height = 1000;
+    var cap = null;
+    if (cfg.caption) {
+      cap = document.createElement("figcaption");
+      cap.className = "photo-slot__caption";
+      cap.textContent = cfg.caption;
+    }
+    /* If the file is missing, put the "Photo coming soon" space back */
+    img.addEventListener("error", function () {
+      img.replaceWith(frame);
+      if (cap) cap.remove();
     });
+    img.src = cfg.src;
+    frame.replaceWith(img);
+    if (cap) fig.appendChild(cap);
   });
 
   /* ---------------- Navigation ---------------- */

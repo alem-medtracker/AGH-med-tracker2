@@ -727,6 +727,7 @@ dl, dd { margin: 0; }
   border-radius: var(--radius-lg);
 }
 .photo-slot__img { object-fit: cover; box-shadow: var(--shadow); }
+.photo-slot__caption { margin-top: .5rem; font-size: .8rem; color: var(--muted); }
 .photo-slot__frame {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35rem;
   border: 1.5px dashed rgba(23, 50, 77, .25);

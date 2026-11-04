@@ -49,7 +49,7 @@ The site is built to use the **actual photograph of the house** in the hero, Our
    This uses ImageMagick to create compressed, responsive versions (`assets/img/home/exterior-640/1024/1600.jpg` and `.webp`). It also removes location metadata from the files.
 3. Commit and publish. No other edits are needed.
 
-**Section photos:** the Support, Transportation, Neighborhood and Activities sections each have a "Photo coming soon" placeholder. Put a photo in `assets/img/gallery/` and set its `src` (and a short `alt` description) under `sectionPhotos` in `site-config.js`; the placeholder is replaced automatically.
+**Section pictures:** the Support, Transportation, Neighborhood and Activities sections show illustrations (cooking together, heading out, a neighborhood walk, art and games). To swap in a real photo, put it in `assets/img/gallery/`, then under `sectionPhotos` in `site-config.js` change `src` to its file name, update `alt`, and set `caption` to `""`.
 
 **More room photos:** put them in `assets/img/gallery/`, for example `living-room.jpg`. Then set the matching `src` in the `gallery` list in `site-config.js`. Rooms without a photo show a tidy "Photo coming soon" tile. To hide those tiles, set `showEmptyGallerySlots: false`.
 
